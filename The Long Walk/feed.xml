@@ -6,7 +6,14 @@
   <atom:link href="https://homininhistory.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Articles on human evolution: hominin species, fossil sites, ancient DNA and the Stone Age.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 13 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 27 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Paranthropus vs Homo erectus: Footprints on One Shore</title>
+    <link>https://homininhistory.com/blog/paranthropus-vs-homo-erectus</link>
+    <guid isPermaLink="true">https://homininhistory.com/blog/paranthropus-vs-homo-erectus</guid>
+    <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+    <description>Paranthropus vs Homo erectus: 1.5-million-year-old footprints at Koobi Fora put both species on one Kenyan lakeshore. What the tracks show, and what is debated.</description>
+  </item>
   <item>
     <title>Yamnaya: The Steppe Herders Who Remade Europe’s DNA</title>
     <link>https://homininhistory.com/blog/yamnaya-steppe-herders</link>

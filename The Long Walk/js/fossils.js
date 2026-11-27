@@ -17,6 +17,7 @@
     ["Taung",-27.53,24.62,"South Africa","~2.8 Ma","The Taung Child (A. africanus)","early","/species/australopithecus-africanus"],
     ["Malapa",-25.88,27.80,"South Africa","~1.98 Ma","Australopithecus sediba","early","/blog/homo-habilis-vs-homo-erectus"],
     ["Olduvai Gorge",-2.99,35.35,"Tanzania","~1.9 Ma","OH 5, H. habilis, Oldowan tools","homo","/blog/human-evolution-timeline"],
+    ["Ileret (East Turkana)",4.31,36.25,"Kenya","~1.5 Ma","Footprints of two hominin gaits","homo","/blog/paranthropus-vs-homo-erectus"],
     ["Lake Turkana",3.95,36.20,"Kenya","~1.9–1.5 Ma","Turkana Boy, the “Black Skull”","homo","/blog/human-evolution-timeline"],
     ["Dmanisi",41.33,44.35,"Georgia","~1.8 Ma","Skull 5 — earliest Homo out of Africa","homo","/blog/out-of-africa-theory-explained"],
     ["Trinil",-7.40,111.36,"Indonesia","~1 Ma","“Java Man” — first H. erectus found","homo","/species/homo-erectus"],
