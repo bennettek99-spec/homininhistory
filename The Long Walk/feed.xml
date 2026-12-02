@@ -6,7 +6,14 @@
   <atom:link href="https://homininhistory.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Articles on human evolution: hominin species, fossil sites, ancient DNA and the Stone Age.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 27 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>The Origin of Language: Evidence From Bones and Genes</title>
+    <link>https://homininhistory.com/blog/origin-of-language</link>
+    <guid isPermaLink="true">https://homininhistory.com/blog/origin-of-language</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+    <description>The origin of language left no fossil. Anthropologists test hyoid bones, ear anatomy, FOXP2, shell beads and word trees, and several famous claims have failed.</description>
+  </item>
   <item>
     <title>Paranthropus vs Homo erectus: Footprints on One Shore</title>
     <link>https://homininhistory.com/blog/paranthropus-vs-homo-erectus</link>
