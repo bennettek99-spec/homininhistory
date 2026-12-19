@@ -52,10 +52,10 @@
   function makeLayers(){
     // clusters
     layers.clusters=L.layerGroup();
-    DATA.clusters.forEach(c=>{
+    [...DATA.clusters].sort((a,b)=>b.n-a.n).forEach(c=>{
       const col=REGION_COLORS[c.region]||"#888";
       L.circleMarker([c.lat,c.lon],{
-        radius:Math.max(4,Math.sqrt(c.n)*1.5),color:'#fff',weight:.8,
+        radius:Math.min(20,Math.max(4,2+Math.log10(c.n+1)*4.5)),color:'#fff',weight:.8,
         fillColor:col,fillOpacity:.82
       }).bindPopup(
         `<span class="pp-t">${c.culture}</span>`+
