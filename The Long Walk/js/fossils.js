@@ -72,7 +72,9 @@
       .map(v=>`<span><i style="background:${v.c}"></i>${v.label}</span>`).join('');
   }
   function initMap(){
-    map=L.map('map',{worldCopyJump:true,minZoom:1,maxZoom:8,scrollWheelZoom:false}).setView([25,25],2);
+    map=L.map('map',{worldCopyJump:true,minZoom:1,maxZoom:8,zoomSnap:0.25,scrollWheelZoom:false});
+    const bounds=L.latLngBounds(SITES.map(s=>[s[1],s[2]]));
+    map.fitBounds(bounds,{padding:[24,24],maxZoom:3});
     map.on('click',()=>map.scrollWheelZoom.enable());
     map.on('mouseout',()=>map.scrollWheelZoom.disable());
     setTile(); makeLayers(); buildLegend();
