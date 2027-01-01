@@ -6,7 +6,14 @@
   <atom:link href="https://homininhistory.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Articles on human evolution: hominin species, fossil sites, ancient DNA and the Stone Age.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Jomon People of Japan: Pottery, DNA and a Living Legacy</title>
+    <link>https://homininhistory.com/blog/jomon-people-japan</link>
+    <guid isPermaLink="true">https://homininhistory.com/blog/jomon-people-japan</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+    <description>The Jomon people of Japan were settled hunter-gatherers known for cord-marked pottery. Ancient DNA shows a deep lineage that still shapes ancestry across Japan.</description>
+  </item>
   <item>
     <title>The Origin of Language: Evidence From Bones and Genes</title>
     <link>https://homininhistory.com/blog/origin-of-language</link>
