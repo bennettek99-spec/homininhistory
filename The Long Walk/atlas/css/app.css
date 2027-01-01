@@ -906,3 +906,49 @@ input:checked + .switch::after { transform: translateX(14px); }
   *, *::before, *::after { animation-duration: .01ms !important;
     animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* ── Atlas overview block inside left rail ──────────────────────────────── */
+.atlas-intro {
+  border-bottom: 1px solid var(--glass-line);
+  padding: 10px 14px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  flex: 0 0 auto;
+}
+.atlas-intro summary {
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--amber);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.atlas-intro summary::-webkit-details-marker { display: none; }
+.atlas-intro summary::after {
+  content: "▾";
+  font-size: 12px;
+  color: var(--ink-3);
+  transition: transform 0.2s var(--ease);
+}
+.atlas-intro:not([open]) summary::after { transform: rotate(-90deg); }
+.atlas-intro section {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  max-height: 165px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.atlas-intro strong { color: var(--ink); font-weight: 600; }
+.atlas-intro a {
+  color: var(--cyan);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(62, 201, 214, 0.35);
+}
+.atlas-intro a:hover { color: var(--amber); border-color: var(--amber); }

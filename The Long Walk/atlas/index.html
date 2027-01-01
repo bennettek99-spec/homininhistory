@@ -4,23 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<title>AADR Genome Atlas — an interactive globe of ancient human genomes</title>
-<meta name="description" content="Explore all 23,089 individuals in the Allen Ancient DNA Resource on an interactive 3D globe — across space, time, culture and genetics.">
+<title>AADR Genome Atlas — Ancient Human Genomes on a 3D Globe</title>
+<meta name="description" content="Explore 23,089 ancient and present-day human genomes from the Allen Ancient DNA Resource (AADR v66.p1) on an interactive 3D globe by era, site, and ancestry.">
 <link rel="canonical" href="https://homininhistory.com/atlas/">
-<!-- Full-screen WebGL tool: almost no crawlable text by design. Kept out of the
-     index so it isn't judged as a thin content page; still linked and usable.
-     The atlas is described in prose on /migration. -->
-<meta name="robots" content="noindex, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hominin History">
-<meta property="og:title" content="AADR Genome Atlas — an interactive globe of ancient human genomes">
-<meta property="og:description" content="All 23,089 individuals in the Allen Ancient DNA Resource, mapped on a 3D globe across space, time, culture and genetics.">
+<meta property="og:title" content="AADR Genome Atlas — Ancient Human Genomes on a 3D Globe">
+<meta property="og:description" content="Explore 23,089 ancient and present-day human genomes from the Allen Ancient DNA Resource (AADR v66.p1) on an interactive 3D globe by era, site, and ancestry.">
 <meta property="og:url" content="https://homininhistory.com/atlas/">
 <meta property="og:image" content="https://homininhistory.com/assets/og/blog.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AADR Genome Atlas">
-<meta name="twitter:description" content="All 23,089 individuals in the Allen Ancient DNA Resource, mapped on an interactive 3D globe.">
+<meta name="twitter:title" content="AADR Genome Atlas — Ancient Human Genomes on a 3D Globe">
+<meta name="twitter:description" content="Explore 23,089 ancient and present-day human genomes from the Allen Ancient DNA Resource (AADR v66.p1) on an interactive 3D globe by era, site, and ancestry.">
 <meta name="twitter:image" content="https://homininhistory.com/assets/og/blog.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"AADR Genome Atlas","url":"https://homininhistory.com/atlas/","description":"Explore 23,089 ancient and present-day human genomes from the Allen Ancient DNA Resource (AADR v66.p1) on an interactive 3D globe by era, site, and ancestry.","applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"dateModified":"2027-01-01","author":{"@type":"Person","name":"Bennett","url":"https://homininhistory.com/about"},"publisher":{"@type":"Organization","name":"Hominin History"}}</script>
 <link rel="stylesheet" href="css/app.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='13' fill='none' stroke='%23f0b429' stroke-width='2'/><ellipse cx='16' cy='16' rx='5.5' ry='13' fill='none' stroke='%23f0b429' stroke-width='1.4'/><path d='M3.6 12h24.8M3.6 20h24.8' stroke='%23f0b429' stroke-width='1.4'/></svg>">
 </head>
@@ -120,6 +119,14 @@
       </button>
     </div>
   </div>
+  <details class="atlas-intro" open>
+    <summary>About this atlas</summary>
+    <section aria-label="About the AADR Genome Atlas">
+      <p>The <strong>AADR Genome Atlas</strong> maps <strong>23,089 human genomes</strong> (19,096 ancient and 3,993 present-day individuals) from the Allen Ancient DNA Resource (AADR v66.p1, Harvard Dataverse) onto an interactive 3D globe.</p>
+      <p>Samples span roughly <strong>500,000 years ago to the present</strong>, from archaic hominins such as Neanderthals and Denisovans to Paleolithic hunter-gatherers, early Anatolian farmers, Yamnaya steppe pastoralists, J&#333;mon and East Asian groups, and ancient populations of Africa and the Americas.</p>
+      <p>Drag the timeline below to slice by period, filter by region, subsistence, sex, or sequencing coverage, or search by site, archaeological culture, and paper. Click any point to inspect haplogroups and compare individuals, or read <a href="/migration">our migration analysis</a> and <a href="/blog/how-ancient-dna-works">how ancient DNA works</a>.</p>
+    </section>
+  </details>
   <div class="panel-body" id="filter-body"><!-- built by filters.js --></div>
   <div class="panel-foot">
     <div class="foot-stat"><b id="rail-n">—</b> individuals</div>
